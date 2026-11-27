@@ -1,8 +1,8 @@
 class TestidInject < Formula
   desc "Build-time accessibilityIdentifier injection for SwiftUI"
   homepage "https://github.com/JulianWangHZ/Swift-TestId-AutoInject"
-  url "https://github.com/JulianWangHZ/Swift-TestId-AutoInject/releases/download/v0.1.0/testid-inject-0.1.0-macos-universal.tar.gz"
-  sha256 "d12a291d9350f64deca0155af7cc5db8eda0fbfacb2aa6e63bf06340ec6f5db7"
+  url "https://github.com/JulianWangHZ/Swift-TestId-AutoInject/releases/download/v0.1.1/testid-inject-0.1.1-macos-universal.tar.gz"
+  sha256 "22830ce2c5f0961ea66ee5c980dde67939bd8b30a86f4237be3bc75b4f4fdd50"
   license "MIT"
 
   depends_on macos: :sonoma
